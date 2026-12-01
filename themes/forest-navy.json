@@ -1,0 +1,37 @@
+{
+  "name": "Forest & Navy",
+  "font": "Arial",
+  "text": {
+    "ink": "0E2A47",
+    "muted": "4E6378",
+    "onDark": "FFFFFF",
+    "onDarkSoft": "D9F0DF",
+    "onDarkAlt": "C9DCEA",
+    "accent": "F8C850",
+    "onAccent": "0E2A47"
+  },
+  "overlay": {
+    "dark": ["0D2B4A", "0B4A33"],
+    "wash": ["ECF6EE", "E6F0F8"]
+  },
+  "gradients": {
+    "band":  ["0B4A33", "0D2B4A"],
+    "deep":  ["0B4A33", "0D2B4A"],
+    "navy":  ["1D4E7C", "0D2B4A"],
+    "s1":    ["1C8A52", "0B4A33"],
+    "s2":    ["1E7BC8", "0D2B4A"],
+    "s3":    ["16A3A0", "0B5E68"],
+    "s4":    ["7A5AC8", "3B2A6E"],
+    "accent":["F8C850", "E39219"],
+    "glass": ["FFFFFF", "EAF3FA"],
+    "mint":  ["F3FAEF", "E2F0F4"],
+    "coral": ["FBE3DC", "F6D1C6"]
+  },
+  "strokes": { "glass": "B9D7C4", "coral": "EFB7A6" },
+  "status": { "good": "1C8A52", "bad": "D2462E", "neutralFill": "D6E8F6", "quietFill": "EEF2F6" },
+  "officeTheme": {
+    "dk1": "0E2A47", "lt1": "FFFFFF", "dk2": "0B4A33", "lt2": "EEF5EA",
+    "accent1": "157A4A", "accent2": "1565A8", "accent3": "F5B82E", "accent4": "0E8A8A",
+    "accent5": "D2462E", "accent6": "4E6378", "hlink": "1565A8", "folHlink": "0B4A33"
+  }
+}

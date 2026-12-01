@@ -1,0 +1,37 @@
+{
+  "name": "Charcoal & Lime",
+  "font": "Arial",
+  "text": {
+    "ink": "13202B",
+    "muted": "52606D",
+    "onDark": "FFFFFF",
+    "onDarkSoft": "DCE7E3",
+    "onDarkAlt": "C8D3DD",
+    "accent": "C6EE5A",
+    "onAccent": "13202B"
+  },
+  "overlay": {
+    "dark": ["0B1620", "1E3A3A"],
+    "wash": ["F1F6F3", "EDF1F6"]
+  },
+  "gradients": {
+    "band":  ["1E3A3A", "0B1620"],
+    "deep":  ["1E3A3A", "0B1620"],
+    "navy":  ["2A3B4C", "0B1620"],
+    "s1":    ["14B8A6", "0F5E57"],
+    "s2":    ["3B82F6", "1E3A8A"],
+    "s3":    ["A855F7", "5B21B6"],
+    "s4":    ["F97316", "9A3412"],
+    "accent":["D4F57A", "9BCB3B"],
+    "glass": ["FFFFFF", "EEF3F2"],
+    "mint":  ["F4F8F3", "E9EFF3"],
+    "coral": ["FBE3DC", "F6D1C6"]
+  },
+  "strokes": { "glass": "C9D6D3", "coral": "EFB7A6" },
+  "status": { "good": "15925E", "bad": "D2462E", "neutralFill": "DCE6EF", "quietFill": "EEF2F4" },
+  "officeTheme": {
+    "dk1": "13202B", "lt1": "FFFFFF", "dk2": "1E3A3A", "lt2": "F1F6F3",
+    "accent1": "14B8A6", "accent2": "3B82F6", "accent3": "9BCB3B", "accent4": "A855F7",
+    "accent5": "F97316", "accent6": "52606D", "hlink": "3B82F6", "folHlink": "1E3A3A"
+  }
+}

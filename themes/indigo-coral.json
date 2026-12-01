@@ -1,0 +1,37 @@
+{
+  "name": "Indigo & Coral",
+  "font": "Arial",
+  "text": {
+    "ink": "1F1B3A",
+    "muted": "5A5873",
+    "onDark": "FFFFFF",
+    "onDarkSoft": "E3E0FA",
+    "onDarkAlt": "CFD8F2",
+    "accent": "FF8A65",
+    "onAccent": "1F1B3A"
+  },
+  "overlay": {
+    "dark": ["1B1640", "2B2F77"],
+    "wash": ["F1EFFB", "EAF1FA"]
+  },
+  "gradients": {
+    "band":  ["2B2F77", "1B1640"],
+    "deep":  ["2B2F77", "1B1640"],
+    "navy":  ["3D4396", "1B1640"],
+    "s1":    ["5B5BD6", "2B2F77"],
+    "s2":    ["2F8FCF", "18476E"],
+    "s3":    ["1FA39A", "0D5C57"],
+    "s4":    ["B44C9A", "5E2253"],
+    "accent":["FFB08F", "F2674A"],
+    "glass": ["FFFFFF", "EEEDFA"],
+    "mint":  ["F5F4FD", "E8EEF8"],
+    "coral": ["FCE4DE", "F8D0C6"]
+  },
+  "strokes": { "glass": "CBC8EE", "coral": "F0B3A3" },
+  "status": { "good": "1F9D6B", "bad": "D2462E", "neutralFill": "DCE3F7", "quietFill": "EFEFF5" },
+  "officeTheme": {
+    "dk1": "1F1B3A", "lt1": "FFFFFF", "dk2": "2B2F77", "lt2": "F1EFFB",
+    "accent1": "5B5BD6", "accent2": "2F8FCF", "accent3": "FF8A65", "accent4": "1FA39A",
+    "accent5": "D2462E", "accent6": "5A5873", "hlink": "2F8FCF", "folHlink": "2B2F77"
+  }
+}
