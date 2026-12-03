@@ -101,7 +101,7 @@ Claude checks every slide visually before handing the deck over. You'll get the 
 
 ---
 
-## Questions
+## Question and Answers
 
 **Can I edit the deck afterwards?**
 Yes. Titles, text, tables and charts are all normal and editable. The rounded gradient cards are pictures behind the text, so to change a card's colour, ask Claude to rebuild with a different theme.
